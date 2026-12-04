@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e456s-organism-scheduler-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/",
+   "decision_id": "fd_296445b4c64d470186c824e3",
+   "ip_flagged": 0,
+   "merkle_root": "110a5618fec927b4bc83bb4644d24e725c497ecb9570016ea27fbbb44be83a38",
+   "seal_label": "OMEGA-000000726",
+   "seal_number": 726,
+   "sealed_at": "2026-11-28T12:46:11Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_osch_offline.py: exit 0 \u00b7 652/652 checks passed"
+  }
+ }
+}
